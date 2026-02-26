@@ -11,7 +11,7 @@ const steps = [
         description:
             "Tell us what you need in plain language. Our AI instantly shows you the most relevant student freelancers based on skills, ratings, and past work.",
         color: "from-primary-600 to-primary-400",
-        shadow: "shadow-glow-sm",
+        shadow: "shadow-sm",
     },
     {
         step: "02",
@@ -20,7 +20,7 @@ const steps = [
         description:
             "Browse profiles, review portfolios, and place your order. Payment is held in escrow — you only release it when you're 100% satisfied.",
         color: "from-accent to-primary-400",
-        shadow: "shadow-glow-cyan",
+        shadow: "shadow-sm",
     },
     {
         step: "03",
@@ -82,7 +82,7 @@ export default function HowItWorksSection() {
                                     {/* Icon circle */}
                                     <div className="relative mb-6">
                                         <div
-                                            className={`w-16 h-16 rounded-2xl bg-gradient-to-br ${step.color} ${step.shadow} flex items-center justify-center group-hover:scale-110 transition-transform duration-300`}
+                                            className={`w-16 h-16 rounded-lg bg-gradient-to-br ${step.color} ${step.shadow} flex items-center justify-center group-hover:scale-110 transition-transform duration-300`}
                                         >
                                             <Icon className="w-8 h-8 text-white" />
                                         </div>

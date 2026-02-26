@@ -91,7 +91,7 @@ export default function DashboardPage() {
                 {/* ── Profile header ── */}
                 <motion.div initial={{ opacity: 0, y: -10 }} animate={{ opacity: 1, y: 0 }} className="glass-card p-6 mb-6">
                     <div className="flex flex-col sm:flex-row items-start sm:items-center gap-5">
-                        <div className="relative w-20 h-20 rounded-2xl overflow-hidden border-2 border-primary-600/30 shrink-0">
+                        <div className="relative w-20 h-20 rounded-lg overflow-hidden border-2 border-primary-600/30 shrink-0">
                             {avatar ? (
                                 avatar.startsWith("data:") ? (
                                     <img src={avatar as string} alt="Avatar" className="w-full h-full object-cover" />
@@ -99,7 +99,7 @@ export default function DashboardPage() {
                                     <Image src={avatar as string} alt="Avatar" fill className="object-cover" />
                                 )
                             ) : (
-                                <div className="w-full h-full flex items-center justify-center bg-gradient-primary text-white text-2xl font-bold">{user?.name?.charAt(0) ?? "U"}</div>
+                                <div className="w-full h-full flex items-center justify-center bg-primary text-primary-foreground text-white text-2xl font-bold">{user?.name?.charAt(0) ?? "U"}</div>
                             )}
                         </div>
                         <div className="flex-1 min-w-0">
@@ -129,7 +129,7 @@ export default function DashboardPage() {
                         const Icon = s.icon;
                         return (
                             <motion.div key={s.label} initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: i * 0.07 }} className="glass-card p-5">
-                                <div className={`w-10 h-10 rounded-xl border ${s.bg} flex items-center justify-center mb-3`}>
+                                <div className={`w-10 h-10 rounded-lg border ${s.bg} flex items-center justify-center mb-3`}>
                                     <Icon className={`w-5 h-5 ${s.color}`} />
                                 </div>
                                 <p className="text-xl font-extrabold text-text-primary">{s.value}</p>
@@ -274,13 +274,13 @@ export default function DashboardPage() {
                             ].map(({ label, href, icon: Icon, desc, onClick }) => (
                                 onClick ? (
                                     <button key={label} onClick={onClick} className="glass-card-hover p-3 flex flex-col gap-1 text-left group">
-                                        <div className="w-8 h-8 rounded-xl bg-primary-600/10 border border-primary-500/20 flex items-center justify-center group-hover:bg-primary-600/20 transition-colors"><Icon className="w-4 h-4 text-primary-400" /></div>
+                                        <div className="w-8 h-8 rounded-lg bg-primary-600/10 border border-primary-500/20 flex items-center justify-center group-hover:bg-primary-600/20 transition-colors"><Icon className="w-4 h-4 text-primary-400" /></div>
                                         <p className="text-xs font-semibold text-text-primary">{label}</p>
                                         <p className="text-xs text-text-muted">{desc}</p>
                                     </button>
                                 ) : (
                                     <Link key={label} href={href} className="glass-card-hover p-3 flex flex-col gap-1 group">
-                                        <div className="w-8 h-8 rounded-xl bg-primary-600/10 border border-primary-500/20 flex items-center justify-center group-hover:bg-primary-600/20 transition-colors"><Icon className="w-4 h-4 text-primary-400" /></div>
+                                        <div className="w-8 h-8 rounded-lg bg-primary-600/10 border border-primary-500/20 flex items-center justify-center group-hover:bg-primary-600/20 transition-colors"><Icon className="w-4 h-4 text-primary-400" /></div>
                                         <p className="text-xs font-semibold text-text-primary">{label}</p>
                                         <p className="text-xs text-text-muted">{desc}</p>
                                     </Link>

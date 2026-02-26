@@ -28,7 +28,7 @@ function Avatar({ src, alt, size = 96 }: { src?: string | null; alt: string; siz
         );
     }
     return (
-        <div className="w-full h-full flex items-center justify-center bg-gradient-primary text-white font-bold" style={{ fontSize: size * 0.35 }}>
+        <div className="w-full h-full flex items-center justify-center bg-primary text-primary-foreground text-white font-bold" style={{ fontSize: size * 0.35 }}>
             {alt.charAt(0).toUpperCase()}
         </div>
     );
@@ -81,7 +81,7 @@ export default function PublicProfileClient({ user }: Props) {
                             transition={{ duration: 0.4 }}
                             className="relative shrink-0"
                         >
-                            <div className="w-28 h-28 sm:w-36 sm:h-36 rounded-2xl overflow-hidden border-4 border-background shadow-glow-sm">
+                            <div className="w-28 h-28 sm:w-36 sm:h-36 rounded-lg overflow-hidden border-4 border-background shadow-sm">
                                 <Avatar src={avatarSrc} alt={user.name ?? "User"} size={144} />
                             </div>
                             {user.isVerified && (
@@ -228,14 +228,14 @@ export default function PublicProfileClient({ user }: Props) {
                         <button
                             key={tab}
                             onClick={() => setActiveTab(tab)}
-                            className={`relative px-5 py-2 rounded-xl text-sm font-medium transition-all duration-200 ${activeTab === tab
+                            className={`relative px-5 py-2 rounded-lg text-sm font-medium transition-all duration-200 ${activeTab === tab
                                     ? "text-text-primary bg-primary-600/20 border border-primary-500/30"
                                     : "text-text-muted hover:text-text-secondary hover:bg-white/5"
                                 }`}
                         >
                             {tab}
                             {activeTab === tab && (
-                                <motion.div layoutId="tab-indicator" className="absolute inset-0 rounded-xl border border-primary-500/30 bg-primary-600/10" style={{ zIndex: -1 }} />
+                                <motion.div layoutId="tab-indicator" className="absolute inset-0 rounded-lg border border-primary-500/30 bg-primary-600/10" style={{ zIndex: -1 }} />
                             )}
                         </button>
                     ))}
@@ -327,7 +327,7 @@ export default function PublicProfileClient({ user }: Props) {
                                         >
                                             {/* Timeline dot */}
                                             <div className="flex flex-col items-center gap-1 shrink-0">
-                                                <div className="w-10 h-10 rounded-xl bg-primary-600/15 border border-primary-500/20 flex items-center justify-center">
+                                                <div className="w-10 h-10 rounded-lg bg-primary-600/15 border border-primary-500/20 flex items-center justify-center">
                                                     <Building2 className="w-5 h-5 text-primary-400" />
                                                 </div>
                                                 {i < user.workHistory.length - 1 && <div className="w-px flex-1 bg-primary-600/20 mt-1" />}
@@ -380,7 +380,7 @@ export default function PublicProfileClient({ user }: Props) {
                                         >
                                             <div className="flex items-start justify-between">
                                                 <div className="flex items-center gap-3">
-                                                    <div className="w-10 h-10 rounded-xl overflow-hidden">
+                                                    <div className="w-10 h-10 rounded-lg overflow-hidden">
                                                         <Avatar src={review.reviewer?.profileImage || review.reviewer?.image} alt={review.reviewer?.name ?? "R"} size={40} />
                                                     </div>
                                                     <div>

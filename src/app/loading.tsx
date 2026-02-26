@@ -2,7 +2,7 @@ export default function RootLoading() {
     return (
         <div className="min-h-screen flex items-center justify-center">
             <div className="flex flex-col items-center gap-4">
-                <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-violet-600 to-violet-400 flex items-center justify-center animate-pulse">
+                <div className="w-12 h-12 rounded-lg bg-gradient-to-br from-violet-600 to-violet-400 flex items-center justify-center animate-pulse">
                     <svg className="w-6 h-6 text-white fill-white" viewBox="0 0 24 24">
                         <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
                     </svg>

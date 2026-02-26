@@ -60,8 +60,8 @@ export default function HeroSection() {
     return (
         <section className="relative min-h-screen flex items-center pt-20 lg:pt-28 overflow-hidden">
             {/* Glow orbs */}
-            <div className="glow-orb w-[600px] h-[600px] bg-primary-600/20 -top-32 -left-32 animate-pulse-slow" />
-            <div className="glow-orb w-[400px] h-[400px] bg-accent/10 bottom-0 right-0 animate-pulse-slow" style={{ animationDelay: "2s" }} />
+            <div className="glow-orb w-[600px] h-[600px] bg-primary-600/20 -top-32 -left-32 " />
+            <div className="glow-orb w-[400px] h-[400px] bg-accent/10 bottom-0 right-0 " style={{ animationDelay: "2s" }} />
 
             <div className="section-container w-full">
                 <div className="grid lg:grid-cols-2 gap-16 items-center">
@@ -98,7 +98,7 @@ export default function HeroSection() {
                                     initial={{ scaleX: 0 }}
                                     animate={{ scaleX: 1 }}
                                     transition={{ duration: 0.6, delay: 0.8 }}
-                                    className="absolute -bottom-2 left-0 right-0 h-1 bg-gradient-primary rounded-full origin-left"
+                                    className="absolute -bottom-2 left-0 right-0 h-1 bg-primary text-primary-foreground rounded-full origin-left"
                                 />
                             </span>
                         </motion.h1>
@@ -179,7 +179,7 @@ export default function HeroSection() {
                         >
                             <div className="w-72 h-72 rounded-full border border-primary-600/20 flex items-center justify-center">
                                 <div className="w-52 h-52 rounded-full border border-primary-600/30 bg-primary-600/5 flex items-center justify-center">
-                                    <div className="w-32 h-32 rounded-full bg-gradient-primary flex items-center justify-center shadow-glow animate-glow-pulse">
+                                    <div className="w-32 h-32 rounded-full bg-primary text-primary-foreground flex items-center justify-center shadow-md ">
                                         <Zap className="w-16 h-16 text-white fill-white" />
                                     </div>
                                 </div>

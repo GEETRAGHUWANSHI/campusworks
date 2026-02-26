@@ -74,7 +74,7 @@ export function GigCard({ gig, index = 0 }: GigCardProps) {
                             {avatar ? (
                                 <Image src={avatar} alt={gig.user.name ?? "User"} width={32} height={32} className="object-cover w-full h-full" />
                             ) : (
-                                <div className="w-full h-full bg-gradient-primary flex items-center justify-center text-white text-xs font-bold">
+                                <div className="w-full h-full bg-primary text-primary-foreground flex items-center justify-center text-white text-xs font-bold">
                                     {gig.user.name?.charAt(0) ?? "U"}
                                 </div>
                             )}

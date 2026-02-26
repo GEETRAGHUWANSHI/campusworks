@@ -124,7 +124,7 @@ export function EditProfileModal({ profile, onClose, onSaved }: EditProfileModal
                     </div>
 
                     <form onSubmit={handleSubmit} className="p-6 space-y-5">
-                        {error && <div className="px-4 py-3 rounded-xl bg-red-500/10 border border-red-500/30 text-sm text-red-300">{error}</div>}
+                        {error && <div className="px-4 py-3 rounded-lg bg-red-500/10 border border-red-500/30 text-sm text-red-300">{error}</div>}
 
                         {/* Profile photo */}
                         <div>
@@ -168,7 +168,7 @@ export function EditProfileModal({ profile, onClose, onSaved }: EditProfileModal
                             <div className="grid grid-cols-3 gap-2">
                                 {[{ v: "CLIENT", l: "Client", e: "💼" }, { v: "FREELANCER", l: "Freelancer", e: "⚡" }, { v: "BOTH", l: "Both", e: "🚀" }].map(({ v, l, e }) => (
                                     <button key={v} type="button" onClick={() => setFormData((p) => ({ ...p, role: v }))}
-                                        className={`p-3 rounded-xl border text-center text-sm transition-all ${formData.role === v ? "border-primary-500/60 bg-primary-600/20" : "border-white/10 bg-white/5 hover:border-white/20"}`}>
+                                        className={`p-3 rounded-lg border text-center text-sm transition-all ${formData.role === v ? "border-primary-500/60 bg-primary-600/20" : "border-white/10 bg-white/5 hover:border-white/20"}`}>
                                         <span className="text-xl block mb-1">{e}</span>{l}
                                     </button>
                                 ))}

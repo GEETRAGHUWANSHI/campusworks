@@ -91,8 +91,8 @@ export default function LoginPage() {
             {/* ── Left panel (decorative) ── */}
             <div className="hidden lg:flex lg:w-1/2 relative overflow-hidden bg-gradient-to-br from-primary-900 to-background items-center justify-center p-12">
                 {/* Glow orbs */}
-                <div className="glow-orb w-96 h-96 bg-primary-600/30 -top-20 -left-20 animate-pulse-slow" />
-                <div className="glow-orb w-64 h-64 bg-accent/20 bottom-10 right-10 animate-pulse-slow" style={{ animationDelay: "2s" }} />
+                <div className="glow-orb w-96 h-96 bg-primary-600/30 -top-20 -left-20 " />
+                <div className="glow-orb w-64 h-64 bg-accent/20 bottom-10 right-10 " style={{ animationDelay: "2s" }} />
 
                 <motion.div
                     initial={{ opacity: 0, x: -40 }}
@@ -102,7 +102,7 @@ export default function LoginPage() {
                 >
                     {/* Logo */}
                     <div className="flex items-center justify-center gap-3 mb-10">
-                        <div className="w-12 h-12 rounded-2xl bg-gradient-primary flex items-center justify-center shadow-glow">
+                        <div className="w-12 h-12 rounded-lg bg-primary text-primary-foreground flex items-center justify-center shadow-md">
                             <Zap className="w-7 h-7 text-white fill-white" />
                         </div>
                         <span className="text-3xl font-extrabold text-text-primary">
@@ -141,7 +141,7 @@ export default function LoginPage() {
             <div className="w-full lg:w-1/2 flex items-center justify-center p-6 sm:p-12 relative">
                 {/* Mobile logo */}
                 <div className="absolute top-6 left-6 flex lg:hidden items-center gap-2">
-                    <div className="w-8 h-8 rounded-xl bg-gradient-primary flex items-center justify-center">
+                    <div className="w-8 h-8 rounded-lg bg-primary text-primary-foreground flex items-center justify-center">
                         <Zap className="w-4 h-4 text-white fill-white" />
                     </div>
                     <span className="text-lg font-bold text-text-primary">
@@ -178,7 +178,7 @@ export default function LoginPage() {
                                 initial={{ opacity: 0, y: -8, scale: 0.97 }}
                                 animate={{ opacity: 1, y: 0, scale: 1 }}
                                 exit={{ opacity: 0, y: -8, scale: 0.97 }}
-                                className="flex items-start gap-3 px-4 py-3 rounded-xl bg-red-500/10 border border-red-500/30 mb-6"
+                                className="flex items-start gap-3 px-4 py-3 rounded-lg bg-red-500/10 border border-red-500/30 mb-6"
                             >
                                 <AlertCircle className="w-5 h-5 text-red-400 mt-0.5 shrink-0" />
                                 <p className="text-sm text-red-300">{error}</p>
@@ -190,7 +190,7 @@ export default function LoginPage() {
                     <button
                         onClick={handleGoogleLogin}
                         disabled={isGoogleLoading || isLoading}
-                        className="w-full flex items-center justify-center gap-3 px-5 py-3.5 rounded-xl
+                        className="w-full flex items-center justify-center gap-3 px-5 py-3.5 rounded-lg
               bg-white/5 border border-white/10 text-text-primary font-medium
               hover:bg-white/10 hover:border-white/20 transition-all duration-200
               disabled:opacity-50 disabled:cursor-not-allowed mb-6"

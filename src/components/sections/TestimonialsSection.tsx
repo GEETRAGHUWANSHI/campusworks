@@ -76,7 +76,7 @@ export default function TestimonialsSection() {
     return (
         <section id="testimonials" className="py-24 relative overflow-hidden">
             {/* Background */}
-            <div className="glow-orb w-[500px] h-[500px] bg-primary-600/10 top-0 right-0 animate-pulse-slow" />
+            <div className="glow-orb w-[500px] h-[500px] bg-primary-600/10 top-0 right-0 " />
 
             <div className="section-container relative z-10">
                 {/* Header */}
@@ -126,7 +126,7 @@ export default function TestimonialsSection() {
                             {/* Author */}
                             <div className="flex items-center gap-3 pt-2 border-t border-white/5">
                                 <div
-                                    className={`w-10 h-10 rounded-xl bg-gradient-to-br ${t.avatarBg} flex items-center justify-center text-sm font-bold text-white`}
+                                    className={`w-10 h-10 rounded-lg bg-gradient-to-br ${t.avatarBg} flex items-center justify-center text-sm font-bold text-white`}
                                 >
                                     {t.avatar}
                                 </div>

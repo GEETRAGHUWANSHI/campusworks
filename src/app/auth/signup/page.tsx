@@ -162,8 +162,8 @@ export default function SignupPage() {
         <div className="min-h-screen flex">
             {/* ── Left decorative panel ── */}
             <div className="hidden lg:flex lg:w-1/2 relative overflow-hidden bg-gradient-to-br from-primary-900 to-background items-center justify-center p-12">
-                <div className="glow-orb w-96 h-96 bg-primary-600/25 -top-20 -right-10 animate-pulse-slow" />
-                <div className="glow-orb w-64 h-64 bg-accent/15 bottom-10 -left-10 animate-pulse-slow" style={{ animationDelay: "1.5s" }} />
+                <div className="glow-orb w-96 h-96 bg-primary-600/25 -top-20 -right-10 " />
+                <div className="glow-orb w-64 h-64 bg-accent/15 bottom-10 -left-10 " style={{ animationDelay: "1.5s" }} />
 
                 <motion.div
                     initial={{ opacity: 0, x: -40 }}
@@ -172,7 +172,7 @@ export default function SignupPage() {
                     className="relative z-10 text-center max-w-sm"
                 >
                     <div className="flex items-center justify-center gap-3 mb-10">
-                        <div className="w-12 h-12 rounded-2xl bg-gradient-primary flex items-center justify-center shadow-glow">
+                        <div className="w-12 h-12 rounded-lg bg-primary text-primary-foreground flex items-center justify-center shadow-md">
                             <Zap className="w-7 h-7 text-white fill-white" />
                         </div>
                         <span className="text-3xl font-extrabold">
@@ -205,7 +205,7 @@ export default function SignupPage() {
             <div className="w-full lg:w-1/2 flex items-center justify-center p-6 sm:p-12 relative overflow-hidden">
                 {/* Mobile logo */}
                 <div className="absolute top-6 left-6 flex lg:hidden items-center gap-2">
-                    <div className="w-8 h-8 rounded-xl bg-gradient-primary flex items-center justify-center">
+                    <div className="w-8 h-8 rounded-lg bg-primary text-primary-foreground flex items-center justify-center">
                         <Zap className="w-4 h-4 text-white fill-white" />
                     </div>
                     <span className="text-lg font-bold">
@@ -257,7 +257,7 @@ export default function SignupPage() {
                                 initial={{ opacity: 0, y: -8 }}
                                 animate={{ opacity: 1, y: 0 }}
                                 exit={{ opacity: 0, y: -8 }}
-                                className="flex items-start gap-3 px-4 py-3 rounded-xl bg-red-500/10 border border-red-500/30 mb-5"
+                                className="flex items-start gap-3 px-4 py-3 rounded-lg bg-red-500/10 border border-red-500/30 mb-5"
                             >
                                 <AlertCircle className="w-5 h-5 text-red-400 mt-0.5 shrink-0" />
                                 <p className="text-sm text-red-300">{error}</p>
@@ -279,7 +279,7 @@ export default function SignupPage() {
                                 <button
                                     onClick={handleGoogleSignup}
                                     disabled={isGoogleLoading}
-                                    className="w-full flex items-center justify-center gap-3 px-5 py-3.5 rounded-xl
+                                    className="w-full flex items-center justify-center gap-3 px-5 py-3.5 rounded-lg
                     bg-white/5 border border-white/10 text-text-primary font-medium
                     hover:bg-white/10 hover:border-white/20 transition-all duration-200
                     disabled:opacity-50 disabled:cursor-not-allowed mb-5"
@@ -352,8 +352,8 @@ export default function SignupPage() {
                                                     key={opt.value}
                                                     type="button"
                                                     onClick={() => setFormData((p) => ({ ...p, role: opt.value }))}
-                                                    className={`relative p-3 rounded-xl border text-center transition-all duration-200 ${formData.role === opt.value
-                                                            ? "border-primary-500/60 bg-primary-600/20 shadow-glow-sm"
+                                                    className={`relative p-3 rounded-lg border text-center transition-all duration-200 ${formData.role === opt.value
+                                                            ? "border-primary-500/60 bg-primary-600/20 shadow-sm"
                                                             : "border-white/10 bg-white/5 hover:border-white/20 hover:bg-white/8"
                                                         }`}
                                                 >

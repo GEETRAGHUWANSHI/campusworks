@@ -46,7 +46,7 @@ export default function CategoriesSection() {
                                     href={cat.href}
                                     className={`glass-card-hover p-5 flex flex-col items-center gap-3 text-center border ${cat.bg} group`}
                                 >
-                                    <div className={`w-12 h-12 rounded-xl border flex items-center justify-center ${cat.bg} group-hover:scale-110 transition-transform duration-300`}>
+                                    <div className={`w-12 h-12 rounded-lg border flex items-center justify-center ${cat.bg} group-hover:scale-110 transition-transform duration-300`}>
                                         <Icon className={`w-6 h-6 ${cat.color}`} />
                                     </div>
                                     <div>

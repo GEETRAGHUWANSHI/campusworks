@@ -31,7 +31,7 @@ interface OrderDetail {
 
 function Avatar({ src, name, size = 40 }: { src?: string | null; name: string; size?: number }) {
     if (src) return <Image src={src} alt={name} width={size} height={size} className="object-cover w-full h-full" />;
-    return <div className="w-full h-full bg-gradient-primary flex items-center justify-center text-white text-sm font-bold">{name.charAt(0)}</div>;
+    return <div className="w-full h-full bg-primary text-primary-foreground flex items-center justify-center text-white text-sm font-bold">{name.charAt(0)}</div>;
 }
 
 export default function OrderDetailPage() {
@@ -101,7 +101,7 @@ export default function OrderDetailPage() {
                 {isSuccess && (
                     <motion.div
                         initial={{ opacity: 0, y: -12 }} animate={{ opacity: 1, y: 0 }}
-                        className="mb-6 flex items-center gap-3 px-5 py-4 rounded-2xl bg-green-500/10 border border-green-500/30"
+                        className="mb-6 flex items-center gap-3 px-5 py-4 rounded-lg bg-green-500/10 border border-green-500/30"
                     >
                         <CheckCircle2 className="w-5 h-5 text-green-400 shrink-0" />
                         <div>
@@ -117,7 +117,7 @@ export default function OrderDetailPage() {
                         {/* Gig info */}
                         <div className="glass-card p-5">
                             <div className="flex gap-4">
-                                <div className="relative w-20 h-16 rounded-xl overflow-hidden bg-background-secondary shrink-0">
+                                <div className="relative w-20 h-16 rounded-lg overflow-hidden bg-background-secondary shrink-0">
                                     {order.gig.images?.[0] ? (
                                         <Image src={order.gig.images[0]} alt={order.gig.title} fill className="object-cover" />
                                     ) : (
@@ -153,7 +153,7 @@ export default function OrderDetailPage() {
                         </div>
 
                         {/* Action buttons */}
-                        {error && <div className="px-4 py-3 rounded-xl bg-red-500/10 border border-red-500/30 text-sm text-red-300">{error}</div>}
+                        {error && <div className="px-4 py-3 rounded-lg bg-red-500/10 border border-red-500/30 text-sm text-red-300">{error}</div>}
 
                         <div className="glass-card p-5 space-y-3">
                             <h2 className="text-base font-bold text-text-primary">Actions</h2>
@@ -193,7 +193,7 @@ export default function OrderDetailPage() {
                             )}
 
                             {["PENDING", "ACTIVE"].includes(order.status) && (
-                                <button onClick={() => takeAction("cancel")} disabled={actionLoading} className="w-full py-3 rounded-xl text-sm text-red-400 border border-red-500/20 hover:bg-red-500/10 transition-all">
+                                <button onClick={() => takeAction("cancel")} disabled={actionLoading} className="w-full py-3 rounded-lg text-sm text-red-400 border border-red-500/20 hover:bg-red-500/10 transition-all">
                                     Cancel Order
                                 </button>
                             )}
@@ -281,7 +281,7 @@ export default function OrderDetailPage() {
                         <div className="glass-card p-5">
                             <p className="text-xs font-semibold text-text-muted uppercase tracking-wider mb-3">Client</p>
                             <Link href={`/profile/${order.client.username}`} className="flex items-center gap-3 group">
-                                <div className="w-10 h-10 rounded-xl overflow-hidden shrink-0">
+                                <div className="w-10 h-10 rounded-lg overflow-hidden shrink-0">
                                     <Avatar src={order.client.profileImage || order.client.image} name={order.client.name ?? "C"} size={40} />
                                 </div>
                                 <div>
@@ -295,7 +295,7 @@ export default function OrderDetailPage() {
                         <div className="glass-card p-5">
                             <p className="text-xs font-semibold text-text-muted uppercase tracking-wider mb-3">Freelancer</p>
                             <Link href={`/profile/${order.freelancer.username}`} className="flex items-center gap-3 group">
-                                <div className="w-10 h-10 rounded-xl overflow-hidden shrink-0">
+                                <div className="w-10 h-10 rounded-lg overflow-hidden shrink-0">
                                     <Avatar src={order.freelancer.profileImage || order.freelancer.image} name={order.freelancer.name ?? "F"} size={40} />
                                 </div>
                                 <div>

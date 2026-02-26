@@ -76,7 +76,7 @@ export function ImageUploader({
             {value.length < maxFiles && (
                 <div
                     {...getRootProps()}
-                    className={`border-2 border-dashed rounded-xl p-6 text-center cursor-pointer transition-all duration-200 ${isDragActive
+                    className={`border-2 border-dashed rounded-lg p-6 text-center cursor-pointer transition-all duration-200 ${isDragActive
                             ? "border-primary-500 bg-primary-600/10"
                             : "border-primary-600/30 hover:border-primary-500/60 hover:bg-primary-600/5"
                         } ${uploading ? "opacity-50 pointer-events-none" : ""}`}
@@ -104,7 +104,7 @@ export function ImageUploader({
             {value.length > 0 && (
                 <div className="grid grid-cols-3 sm:grid-cols-4 gap-3">
                     {value.map((url, i) => (
-                        <div key={url} className="relative group aspect-square rounded-xl overflow-hidden bg-background-secondary border border-white/10">
+                        <div key={url} className="relative group aspect-square rounded-lg overflow-hidden bg-background-secondary border border-white/10">
                             {url.startsWith("data:") ? (
                                 // Use regular img tag for data URLs since Next.js Image doesn't support them
                                 <img src={url} alt={`Upload ${i + 1}`} className="w-full h-full object-cover" />

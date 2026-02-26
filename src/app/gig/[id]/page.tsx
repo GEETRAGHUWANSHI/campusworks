@@ -137,11 +137,11 @@ export default function GigDetailPage() {
 
                         {/* Seller quick row */}
                         <Link href={`/profile/${gig.user.username}`} className="flex items-center gap-3 glass-card p-4 hover:border-primary-500/30 transition-colors group">
-                            <div className="w-12 h-12 rounded-2xl overflow-hidden shrink-0">
+                            <div className="w-12 h-12 rounded-lg overflow-hidden shrink-0">
                                 {avatar ? (
                                     <Image src={avatar} alt={gig.user.name ?? "Seller"} width={48} height={48} className="object-cover w-full h-full" />
                                 ) : (
-                                    <div className="w-full h-full bg-gradient-primary flex items-center justify-center text-white font-bold">
+                                    <div className="w-full h-full bg-primary text-primary-foreground flex items-center justify-center text-white font-bold">
                                         {gig.user.name?.charAt(0) ?? "U"}
                                     </div>
                                 )}
@@ -158,7 +158,7 @@ export default function GigDetailPage() {
 
                         {/* Image carousel */}
                         {gig.images.length > 0 && (
-                            <div className="glass-card overflow-hidden rounded-2xl">
+                            <div className="glass-card overflow-hidden rounded-lg">
                                 <div className="relative aspect-video">
                                     <Image src={gig.images[imgIdx]} alt={gig.title} fill className="object-cover" />
                                     {gig.images.length > 1 && (
@@ -223,7 +223,7 @@ export default function GigDetailPage() {
                                                         {review.reviewer.profileImage || review.reviewer.image ? (
                                                             <Image src={(review.reviewer.profileImage || review.reviewer.image)!} alt={review.reviewer.name ?? "R"} width={36} height={36} className="object-cover w-full h-full" />
                                                         ) : (
-                                                            <div className="w-full h-full bg-gradient-primary flex items-center justify-center text-white text-xs font-bold">
+                                                            <div className="w-full h-full bg-primary text-primary-foreground flex items-center justify-center text-white text-xs font-bold">
                                                                 {review.reviewer.name?.charAt(0) ?? "R"}
                                                             </div>
                                                         )}
@@ -250,11 +250,11 @@ export default function GigDetailPage() {
                         <div className="glass-card p-6">
                             <h2 className="text-lg font-bold text-text-primary mb-5">About the Seller</h2>
                             <div className="flex items-start gap-4">
-                                <div className="w-16 h-16 rounded-2xl overflow-hidden shrink-0">
+                                <div className="w-16 h-16 rounded-lg overflow-hidden shrink-0">
                                     {avatar ? (
                                         <Image src={avatar} alt={gig.user.name ?? "Seller"} width={64} height={64} className="object-cover w-full h-full" />
                                     ) : (
-                                        <div className="w-full h-full bg-gradient-primary flex items-center justify-center text-white text-xl font-bold">
+                                        <div className="w-full h-full bg-primary text-primary-foreground flex items-center justify-center text-white text-xl font-bold">
                                             {gig.user.name?.charAt(0) ?? "U"}
                                         </div>
                                     )}
@@ -311,7 +311,7 @@ export default function GigDetailPage() {
                                     { label: "Orders", value: gig._count.orders },
                                     { label: "Rating", value: reviews.length > 0 ? `${avgRating.toFixed(1)} ⭐` : "New" },
                                 ].map(({ label, value }) => (
-                                    <div key={label} className="bg-white/5 rounded-xl p-3 text-center">
+                                    <div key={label} className="bg-white/5 rounded-lg p-3 text-center">
                                         <p className="font-bold text-text-primary">{value}</p>
                                         <p className="text-xs text-text-muted">{label}</p>
                                     </div>

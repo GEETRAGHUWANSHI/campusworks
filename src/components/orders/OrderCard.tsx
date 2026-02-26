@@ -49,7 +49,7 @@ export function OrderCard({ order, viewAs, index = 0 }: Props) {
         >
             <Link href={`/orders/${order.id}`} className="glass-card-hover flex flex-col sm:flex-row gap-4 p-4 group">
                 {/* Thumbnail */}
-                <div className="relative w-full sm:w-28 h-20 rounded-xl overflow-hidden bg-background-secondary shrink-0">
+                <div className="relative w-full sm:w-28 h-20 rounded-lg overflow-hidden bg-background-secondary shrink-0">
                     {thumbnail ? (
                         <Image src={thumbnail} alt={order.gig.title} fill className="object-cover group-hover:scale-105 transition-transform duration-400" />
                     ) : (
@@ -74,7 +74,7 @@ export function OrderCard({ order, viewAs, index = 0 }: Props) {
                             {otherAvatar ? (
                                 <Image src={otherAvatar} alt={other.name ?? ""} width={24} height={24} className="object-cover w-full h-full" />
                             ) : (
-                                <div className="w-full h-full bg-gradient-primary flex items-center justify-center text-white text-xs font-bold">
+                                <div className="w-full h-full bg-primary text-primary-foreground flex items-center justify-center text-white text-xs font-bold">
                                     {other.name?.charAt(0) ?? "?"}
                                 </div>
                             )}

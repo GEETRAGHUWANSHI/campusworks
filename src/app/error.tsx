@@ -23,7 +23,7 @@ export default function Error({
                 animate={{ opacity: 1, y: 0 }}
                 className="text-center max-w-md"
             >
-                <div className="w-16 h-16 rounded-2xl bg-red-500/10 border border-red-500/20 flex items-center justify-center mx-auto mb-5">
+                <div className="w-16 h-16 rounded-lg bg-red-500/10 border border-red-500/20 flex items-center justify-center mx-auto mb-5">
                     <AlertTriangle className="w-8 h-8 text-red-400" />
                 </div>
                 <h2 className="text-2xl font-extrabold text-white mb-2">Oops! Something went wrong</h2>
@@ -35,13 +35,13 @@ export default function Error({
                 <div className="flex gap-3 justify-center">
                     <button
                         onClick={reset}
-                        className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-violet-600 hover:bg-violet-500 text-white font-semibold text-sm transition-colors"
+                        className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-violet-600 hover:bg-violet-500 text-white font-semibold text-sm transition-colors"
                     >
                         <RefreshCw className="w-4 h-4" /> Try Again
                     </button>
                     <Link
                         href="/"
-                        className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl border border-white/10 bg-white/5 hover:bg-white/10 text-white font-semibold text-sm transition-colors"
+                        className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg border border-white/10 bg-white/5 hover:bg-white/10 text-white font-semibold text-sm transition-colors"
                     >
                         <Home className="w-4 h-4" /> Go Home
                     </Link>

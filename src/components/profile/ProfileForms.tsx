@@ -92,7 +92,7 @@ export function AddProjectForm({ onClose, onSaved }: AddProjectFormProps) {
 
                     <form onSubmit={handleSubmit} className="p-6 space-y-5">
                         {error && (
-                            <div className="px-4 py-3 rounded-xl bg-red-500/10 border border-red-500/30 text-sm text-red-300">
+                            <div className="px-4 py-3 rounded-lg bg-red-500/10 border border-red-500/30 text-sm text-red-300">
                                 {error}
                             </div>
                         )}
@@ -288,7 +288,7 @@ export function AddWorkHistoryForm({ onClose, onSaved }: AddWorkHistoryProps) {
                         </button>
                     </div>
                     <form onSubmit={handleSubmit} className="p-6 space-y-4">
-                        {error && <div className="px-4 py-3 rounded-xl bg-red-500/10 border border-red-500/30 text-sm text-red-300">{error}</div>}
+                        {error && <div className="px-4 py-3 rounded-lg bg-red-500/10 border border-red-500/30 text-sm text-red-300">{error}</div>}
 
                         <div>
                             <label className="block text-sm font-medium text-text-secondary mb-1.5">

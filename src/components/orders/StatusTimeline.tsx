@@ -22,8 +22,8 @@ export function StatusTimeline({ currentStatus }: StatusTimelineProps) {
 
     if (isCancelled) {
         return (
-            <div className="flex items-center gap-3 px-5 py-4 rounded-2xl bg-red-500/10 border border-red-500/20">
-                <div className="w-10 h-10 rounded-xl bg-red-500/20 flex items-center justify-center shrink-0">
+            <div className="flex items-center gap-3 px-5 py-4 rounded-lg bg-red-500/10 border border-red-500/20">
+                <div className="w-10 h-10 rounded-lg bg-red-500/20 flex items-center justify-center shrink-0">
                     <Star className="w-5 h-5 text-red-400" />
                 </div>
                 <div>
@@ -54,7 +54,7 @@ export function StatusTimeline({ currentStatus }: StatusTimelineProps) {
                             className="flex items-start gap-4 pl-0 relative pb-6 last:pb-0"
                         >
                             {/* Dot */}
-                            <div className={`relative z-10 w-10 h-10 rounded-full flex items-center justify-center shrink-0 border-2 transition-all ${done ? "bg-primary-600 border-primary-500 shadow-glow-sm" :
+                            <div className={`relative z-10 w-10 h-10 rounded-full flex items-center justify-center shrink-0 border-2 transition-all ${done ? "bg-primary-600 border-primary-500 shadow-sm" :
                                     active ? "bg-primary-600/20 border-primary-500 animate-pulse" :
                                         "bg-white/5 border-white/10"
                                 }`}>

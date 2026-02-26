@@ -111,7 +111,7 @@ export default function CreateGigPage() {
             <div className="section-container max-w-2xl">
                 {/* Header */}
                 <div className="mb-8 text-center">
-                    <div className="w-14 h-14 rounded-2xl bg-gradient-primary flex items-center justify-center mx-auto mb-4 shadow-glow">
+                    <div className="w-14 h-14 rounded-lg bg-primary text-primary-foreground flex items-center justify-center mx-auto mb-4 shadow-md">
                         <Zap className="w-7 h-7 text-white fill-white" />
                     </div>
                     <h1 className="text-3xl font-extrabold text-text-primary">Create a Gig</h1>
@@ -131,7 +131,7 @@ export default function CreateGigPage() {
                                     className={`flex flex-col items-center gap-1 cursor-pointer ${done ? "opacity-100" : active ? "opacity-100" : "opacity-40"}`}
                                     onClick={() => done && setStep(s.id)}
                                 >
-                                    <div className={`w-10 h-10 rounded-xl flex items-center justify-center border transition-all ${done ? "bg-primary-600 border-primary-500" : active ? "bg-primary-600/20 border-primary-500" : "bg-white/5 border-white/10"}`}>
+                                    <div className={`w-10 h-10 rounded-lg flex items-center justify-center border transition-all ${done ? "bg-primary-600 border-primary-500" : active ? "bg-primary-600/20 border-primary-500" : "bg-white/5 border-white/10"}`}>
                                         {done ? <CheckCircle2 className="w-5 h-5 text-white" /> : <Icon className={`w-5 h-5 ${active ? "text-primary-400" : "text-text-muted"}`} />}
                                     </div>
                                     <span className={`text-xs font-medium hidden sm:block ${active ? "text-primary-300" : "text-text-muted"}`}>{s.title}</span>
@@ -149,7 +149,7 @@ export default function CreateGigPage() {
                     {error && (
                         <motion.div
                             initial={{ opacity: 0, y: -8 }} animate={{ opacity: 1, y: 0 }}
-                            className="flex gap-3 px-4 py-3 rounded-xl bg-red-500/10 border border-red-500/30 mb-6"
+                            className="flex gap-3 px-4 py-3 rounded-lg bg-red-500/10 border border-red-500/30 mb-6"
                         >
                             <X className="w-4 h-4 text-red-400 mt-0.5 shrink-0" />
                             <p className="text-sm text-red-300">{error}</p>
@@ -182,7 +182,7 @@ export default function CreateGigPage() {
                                                 key={cat.slug}
                                                 type="button"
                                                 onClick={() => set("category", cat.slug)}
-                                                className={`flex items-center gap-2 px-3 py-2.5 rounded-xl text-sm text-left transition-all border ${form.category === cat.slug ? "bg-primary-600/20 border-primary-500/60 text-primary-300" : "border-white/10 bg-white/5 text-text-muted hover:border-white/20 hover:text-text-secondary"}`}
+                                                className={`flex items-center gap-2 px-3 py-2.5 rounded-lg text-sm text-left transition-all border ${form.category === cat.slug ? "bg-primary-600/20 border-primary-500/60 text-primary-300" : "border-white/10 bg-white/5 text-text-muted hover:border-white/20 hover:text-text-secondary"}`}
                                             >
                                                 <span className="text-lg shrink-0">{cat.emoji}</span>
                                                 <span className="truncate text-xs leading-tight">{cat.label}</span>

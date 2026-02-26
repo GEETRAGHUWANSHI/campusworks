@@ -17,7 +17,7 @@ export default function NotFound() {
                         404
                     </span>
                     <div className="absolute inset-0 flex items-center justify-center">
-                        <div className="w-20 h-20 rounded-2xl bg-violet-500/10 border border-violet-500/20 flex items-center justify-center">
+                        <div className="w-20 h-20 rounded-lg bg-violet-500/10 border border-violet-500/20 flex items-center justify-center">
                             <FileX2 className="w-10 h-10 text-violet-400" />
                         </div>
                     </div>
@@ -34,13 +34,13 @@ export default function NotFound() {
                 <div className="flex flex-col sm:flex-row gap-3 justify-center">
                     <Link
                         href="/"
-                        className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-violet-600 hover:bg-violet-500 text-white font-semibold text-sm transition-colors"
+                        className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-violet-600 hover:bg-violet-500 text-white font-semibold text-sm transition-colors"
                     >
                         <Home className="w-4 h-4" /> Back to Home
                     </Link>
                     <Link
                         href="/explore"
-                        className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl border border-white/10 bg-white/5 hover:bg-white/10 text-white font-semibold text-sm transition-colors"
+                        className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg border border-white/10 bg-white/5 hover:bg-white/10 text-white font-semibold text-sm transition-colors"
                     >
                         <Search className="w-4 h-4" /> Browse Gigs
                     </Link>

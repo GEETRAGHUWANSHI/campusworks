@@ -89,7 +89,7 @@ export default function ExplorePage() {
                                 value={query}
                                 onChange={(e) => handleFilterChange(() => setQuery(e.target.value))}
                                 placeholder="Search gigs, skills, or categories..."
-                                className="input-field pl-12 pr-4 py-4 text-base rounded-2xl"
+                                className="input-field pl-12 pr-4 py-4 text-base rounded-lg"
                             />
                             {query && (
                                 <button onClick={() => handleFilterChange(() => setQuery(""))} className="absolute right-4 top-1/2 -translate-y-1/2 text-text-muted hover:text-text-primary">
@@ -142,7 +142,7 @@ export default function ExplorePage() {
                                     <button
                                         key={opt.value}
                                         onClick={() => handleFilterChange(() => setSort(opt.value))}
-                                        className={`w-full text-left px-3 py-2 rounded-xl text-sm transition-all ${sort === opt.value ? "bg-primary-600/20 text-primary-300 font-medium" : "text-text-muted hover:text-text-secondary hover:bg-white/5"}`}
+                                        className={`w-full text-left px-3 py-2 rounded-lg text-sm transition-all ${sort === opt.value ? "bg-primary-600/20 text-primary-300 font-medium" : "text-text-muted hover:text-text-secondary hover:bg-white/5"}`}
                                     >
                                         {opt.label}
                                     </button>
@@ -156,7 +156,7 @@ export default function ExplorePage() {
                                     <button
                                         key={i}
                                         onClick={() => handleFilterChange(() => setPriceRange(i))}
-                                        className={`w-full text-left px-3 py-2 rounded-xl text-sm transition-all ${priceRange === i ? "bg-primary-600/20 text-primary-300 font-medium" : "text-text-muted hover:text-text-secondary hover:bg-white/5"}`}
+                                        className={`w-full text-left px-3 py-2 rounded-lg text-sm transition-all ${priceRange === i ? "bg-primary-600/20 text-primary-300 font-medium" : "text-text-muted hover:text-text-secondary hover:bg-white/5"}`}
                                     >
                                         {pr.label}
                                     </button>
@@ -227,7 +227,7 @@ export default function ExplorePage() {
                                             <button
                                                 key={p}
                                                 onClick={() => setPage(p)}
-                                                className={`w-10 h-10 rounded-xl text-sm font-medium transition-all ${p === page ? "bg-primary-600 text-white" : "bg-white/5 text-text-muted hover:bg-white/10"}`}
+                                                className={`w-10 h-10 rounded-lg text-sm font-medium transition-all ${p === page ? "bg-primary-600 text-white" : "bg-white/5 text-text-muted hover:bg-white/10"}`}
                                             >
                                                 {p}
                                             </button>
@@ -275,7 +275,7 @@ export default function ExplorePage() {
                                 <p className="text-xs font-medium text-text-muted uppercase tracking-wider mb-2">Sort By</p>
                                 {SORT_OPTIONS.map((opt) => (
                                     <button key={opt.value} onClick={() => handleFilterChange(() => setSort(opt.value))}
-                                        className={`w-full text-left px-3 py-2.5 rounded-xl text-sm transition-all ${sort === opt.value ? "bg-primary-600/20 text-primary-300 font-medium" : "text-text-muted"}`}>
+                                        className={`w-full text-left px-3 py-2.5 rounded-lg text-sm transition-all ${sort === opt.value ? "bg-primary-600/20 text-primary-300 font-medium" : "text-text-muted"}`}>
                                         {opt.label}
                                     </button>
                                 ))}
@@ -285,7 +285,7 @@ export default function ExplorePage() {
                                 <p className="text-xs font-medium text-text-muted uppercase tracking-wider mb-2">Price Range</p>
                                 {PRICE_RANGES.map((pr, i) => (
                                     <button key={i} onClick={() => handleFilterChange(() => setPriceRange(i))}
-                                        className={`w-full text-left px-3 py-2.5 rounded-xl text-sm transition-all ${priceRange === i ? "bg-primary-600/20 text-primary-300 font-medium" : "text-text-muted"}`}>
+                                        className={`w-full text-left px-3 py-2.5 rounded-lg text-sm transition-all ${priceRange === i ? "bg-primary-600/20 text-primary-300 font-medium" : "text-text-muted"}`}>
                                         {pr.label}
                                     </button>
                                 ))}

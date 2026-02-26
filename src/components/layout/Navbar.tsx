@@ -57,10 +57,10 @@ export default function Navbar() {
                     {/* Logo */}
                     <Link href="/" className="flex items-center gap-2.5 group">
                         <div className="relative">
-                            <div className="w-9 h-9 rounded-xl bg-gradient-primary flex items-center justify-center shadow-glow-sm group-hover:shadow-glow transition-shadow duration-300">
+                            <div className="w-9 h-9 rounded-lg bg-primary text-primary-foreground flex items-center justify-center shadow-sm group-hover:shadow-md transition-shadow duration-300">
                                 <Zap className="w-5 h-5 text-white fill-white" />
                             </div>
-                            <div className="absolute -inset-1 bg-primary-600/30 rounded-xl blur-sm opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+                            <div className="absolute -inset-1 bg-primary-600/30 rounded-lg blur-sm opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                         </div>
                         <span className="text-xl font-bold text-text-primary">
                             Campus<span className="gradient-text">Works</span>
@@ -128,11 +128,11 @@ export default function Navbar() {
                                 </Link>
                                 {/* User avatar dropdown */}
                                 <div className="relative" onMouseEnter={() => setShowUserMenu(true)} onMouseLeave={() => setShowUserMenu(false)}>
-                                    <button className="w-9 h-9 rounded-xl overflow-hidden border-2 border-primary-600/40 hover:border-primary-500 transition-colors">
+                                    <button className="w-9 h-9 rounded-lg overflow-hidden border-2 border-primary-600/40 hover:border-primary-500 transition-colors">
                                         {avatar ? (
                                             <Image src={avatar} alt={session.user?.name ?? ""} width={36} height={36} className="object-cover w-full h-full" />
                                         ) : (
-                                            <div className="w-full h-full bg-gradient-primary flex items-center justify-center text-white text-sm font-bold">
+                                            <div className="w-full h-full bg-primary text-primary-foreground flex items-center justify-center text-white text-sm font-bold">
                                                 {session.user?.name?.charAt(0) ?? "U"}
                                             </div>
                                         )}
@@ -210,7 +210,7 @@ export default function Navbar() {
                                     <Link
                                         href={link.href}
                                         onClick={() => setMobileOpen(false)}
-                                        className="block px-4 py-3 rounded-xl text-sm font-medium text-text-secondary hover:text-text-primary hover:bg-primary-600/10 transition-all duration-200"
+                                        className="block px-4 py-3 rounded-lg text-sm font-medium text-text-secondary hover:text-text-primary hover:bg-primary-600/10 transition-all duration-200"
                                     >
                                         {link.label}
                                     </Link>
